@@ -1,4 +1,4 @@
-Welcome to the wire_harness_tool wiki!
+**Welcome to the wire_harness_tool wiki!**
 
 # Product Description
 * A web-based wire harness tool
@@ -11,7 +11,7 @@ Welcome to the wire_harness_tool wiki!
 * File upload / download
 
 ## To Do
-* File format draft
+* [[File Format Requirements]]
 * Basic Python - Flask backend with static site
 * mockup of schematic editing in canvas 
 
