@@ -17,12 +17,21 @@
 
 # Tech Stack
 
-## Front End
-* Static HTML template with Bootstrap elements for everything outside the editor
+## Wire Harness Core
 * Editor UI: vanilla JS to build a single-page app
 * Canvas: Fabric.js
 
-## Backend
+## Native App (Windows/Mac/Linux)
+* Electron Forge for cross platform native apps
+* wire-harness-core as a submodule
+
+## Web App
+
+### Front End
+* Static HTML template with Bootstrap elements for everything outside the editor
+* wire-harness-core as a submodule
+
+### Backend
 * Python + Flask (login, file uploads, routing)
 
-## Other
+### Other
