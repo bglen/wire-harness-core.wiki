@@ -8,12 +8,21 @@ Welcome to the wire_harness_tool wiki!
 * App integration with electronics distributors such as Octopart, Digikey, etc allow part data and harness component creation to be seamless (similar to RapidHarness). Local harness libraries are created. This will probably turn into the creation of a standard database of components that users can start off with.
 
 # Full Feature List
-
-## Implemented
-
-* None!
+* File upload / download
 
 ## To Do
-* 
+* File format draft
+* Basic Python - Flask backend with static site
+* mockup of schematic editing in canvas 
 
 # Tech Stack
+
+## Front End
+* Static HTML template with Bootstrap elements for everything outside the editor
+* Editor UI: vanilla JS to build a single-page app
+* Canvas: Fabric.js
+
+## Backend
+* Python + Flask (login, file uploads, routing)
+
+## Other
