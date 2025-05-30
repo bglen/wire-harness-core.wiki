@@ -16,9 +16,12 @@ Project-specific Library: .wh_lib
 
 ## Project File Structure
 
-`/my_harness_project/
-   project.wh_proj
-   schematic_1.wh_sch
-   library_1.wh_sch
-   README.md
-`
+/my_harness_project/
+- project.wh_proj
+- schematic_1.wh_sch
+- library_1.wh_sch
+- README.md
+
+## Project Upload / Download
+
+The app would allow you to save a project by downloading a .zip directory of the project. Load in a locally-stored project by choosing a .zip. For version controlled git projects, you would have to select the repository folder, and the app would have to check and grab all the required files (load project file which contains list of required files).
