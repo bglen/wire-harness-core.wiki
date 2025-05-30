@@ -11,7 +11,7 @@
 * File upload / download
 
 ## To Do
-* [[File Format Requirements]]
+* [[Project File Formats]]
 * Basic Python - Flask backend with static site
 * mockup of schematic editing in canvas 
 
