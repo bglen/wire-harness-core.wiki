@@ -1,0 +1,24 @@
+# Requirements
+* Human readable
+* Git friendly
+* Extensible with API
+* Suitable for automation and LLM generation
+
+# File Format implementation
+* YAML for project file and configuration (small amount of data, very human readable)
+* JSON for schematic & netlist data (this data will be large, possibly nested)
+* JSON for component library data
+
+## File Extensions:
+Main Project File: .wh_proj
+Schematic File: .wh_sch
+Project-specific Library: .wh_lib
+
+## Project File Structure
+
+`/my_harness_project/
+   project.wh_proj
+   schematic_1.wh_sch
+   library_1.wh_sch
+   README.md
+`
