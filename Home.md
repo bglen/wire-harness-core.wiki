@@ -12,8 +12,11 @@
 
 ## To Do
 * [[Project File Formats]]
-* Basic Python - Flask backend with static site
-* mockup of schematic editing in canvas 
+* define how [[Data Handling]] works
+* create, place, delete connector objects
+
+## Done
+* basic grid functionality
 
 # Tech Stack
 
