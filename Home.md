@@ -23,6 +23,8 @@
 * basic grid scaling functionality in fabric.js
 * [[Project File Formats]]
 * define how [[Data Handling]] works
+* wire-harness-electron builds from submodule wire-harness-core
+* buildable Electron app via [wire-harness-electron](https://github.com/bglen/wire-harness-electron)
 
 # Tech Stack
 
