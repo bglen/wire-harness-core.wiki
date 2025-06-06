@@ -17,7 +17,7 @@
 * create, place, delete connector objects
 
 ## Done
-* basic grid functionality
+* basic grid scaling functionality in fabric.js
 * [[Project File Formats]]
 * define how [[Data Handling]] works
 
