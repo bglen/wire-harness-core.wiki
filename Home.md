@@ -1,5 +1,3 @@
-**Welcome to the wire_harness_tool wiki!**
-
 # Product Description
 * A cross-platform wire harness design tool for building hardware much quicker. Availible as a web app and Windows/Mac/Linux native offline app.
 
