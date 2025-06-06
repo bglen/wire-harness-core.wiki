@@ -11,12 +11,15 @@
 * File upload / download
 
 ## To Do
-* [[Project File Formats]]
-* define how [[Data Handling]] works
+* project.yaml file definition & documentation
+* schematic.json file definition & documentation
+* library.json  file definition & documentation
 * create, place, delete connector objects
 
 ## Done
 * basic grid functionality
+* [[Project File Formats]]
+* define how [[Data Handling]] works
 
 # Tech Stack
 
