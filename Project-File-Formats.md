@@ -17,9 +17,11 @@ Project-specific Library: .wh_lib
 ## Project File Structure
 
 /my_harness_project/
+- version-history/
 - project.wh_proj
-- schematic_1.wh_sch
-- library_1.wh_sch
+- schematic.wh_sch
+- library.wh_sch
+- library_assets/
 - README.md
 
 ## Project Upload / Download
