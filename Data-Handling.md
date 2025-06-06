@@ -10,6 +10,22 @@
 
 * You can optionally auto-save at intervals or on specific actions.
 
+# Immutable Data & Undo / Redo Functionality
+
+* Immutable edits. This means changes result in a new copy of the project data object. A limited number of these are stored in memory allowing undo / redo functionality.
+
+* For performance: only clone the part of the tree you're editing, not the whole project data.
+
+* Undo/redo becomes trivial: You just keep a stack of past states and revert as needed.
+
+* Debugging is easier: You can snapshot state at any time.
+
+* Pure functions are easier to reason about — no side effects.
+
+* Prompting users to save work: track unsaved work by enabeling a flag (ex: isUnsaved) when an edit is made
+
+* Immer is a JS package designed for dealing with immutable data structures that is a potential candidate for this
+
 # File I/O
 
 ## Electron App
@@ -39,7 +55,7 @@
    * Project file reference
 
 
-## User Concurrency
+# User Concurrency
 User concurrency is naturally supported because everything runs in the client's browser / app
 
 * Project data lives only in memory on the client side.
