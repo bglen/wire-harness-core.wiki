@@ -7,13 +7,14 @@
 * Underlying code-based harness design API will allow future auto-generation of  harness components, and allow existing LLMs with API knowledge to easily automate busywork associated with harness design
 * App integration with electronics distributors such as Octopart, Digikey, etc allow part data and harness component creation to be seamless (similar to RapidHarness). Local harness libraries are created. This will probably turn into the creation of a standard database of components that users can start off with.
 
-# Full Feature List
-* File upload / download
+# Feature List
+[[Feature List]]
 
 ## To Do
+* Populate [[Feature List]] with detailed functionality to develop dev tasks from
 * [[project.wh_proj File Definition]]
-* [[schematic.wh_proj File Definition]]
-* [[library.wh_proj File Definition]]
+* [[schematic.wh_sch File Definition]]
+* [[library.wh_lib File Definition]]
 * create, place, delete connector objects
 
 ## Done
