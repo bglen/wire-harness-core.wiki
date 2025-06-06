@@ -78,9 +78,87 @@ This list is intended to drive development by breaking down high-level functiona
 
 # Schematics
 
+* Object placement and editing
+
+   * Drag-and-drop wires, terminals, connectors
+
+   * Rotate, group, align
+
+* Netlist editing
+
+   * Manual entry or import from ECAD tools
+
+   * Auto-generate nets from wire connections
+
+* Labeling and annotations
+
+   * Add net names, wire IDs, comments
+
+   * Auto-label wires based on netlist or config
+
+* Schematic snapping and grid system
+
+   * Adjustable grid size
+
+   * Smart alignment and spacing tools
+
+* Copy/paste support across sheets
+
+   * Clipboard integration
+
+   * Object duplication with ID reassignment
+
 # Components
 
+* Connector creation wizard
+
+   * Define pin count, layout, gender, mount type
+
+   * Assign part number and metadata
+
+* Wire types and attributes
+
+   * Define gauge, insulation, color, voltage rating
+
+   * Include mechanical and electrical specs
+
+* Splices, terminations, breakouts
+
+   * Specialized parts with rule-based usage
+
+* Reusable component templates
+
+   * Save user-created connectors and wires for future use
+
 # Libraries
+
+* Local component library system
+
+   * Stored in components.wh_lib
+
+   * User-editable JSON/YAML format
+
+* Distributor API integration with search in-app
+
+   * Octopart
+
+   * Digikey
+
+   * Mouser
+
+   * Auto-fill metadata and datasheets
+
+* Part metadata fields
+
+   * Manufacturer
+
+   * part number
+
+   * specs, RoHS compliance, cost, etc.
+
+* Library import/export
+
+   * Share part libraries across users or organizations
 
 # 2D Routing
 
