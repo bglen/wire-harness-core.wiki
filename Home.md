@@ -36,7 +36,7 @@
 * Immutable project data: [Immer](https://immerjs.github.io/immer/)
 
 ## Native App (Windows/Mac/Linux)
-* Electron Forge for cross platform native apps
+* [Electron](https://www.electronjs.org/) for cross platform native apps
 * wire-harness-core as a submodule
 
 ## Web App
