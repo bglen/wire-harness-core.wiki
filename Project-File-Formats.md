@@ -23,7 +23,7 @@
 - version-history/
 - project.wh_proj
 - schematic.wh_sch
-- library.wh_sch
+- library.wh_lib
 - library_assets/
 - README.md
 
