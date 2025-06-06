@@ -10,6 +10,14 @@
 
 * You can optionally auto-save at intervals or on specific actions.
 
+### Data Validation
+
+* Validate project files when loading a project to ensure proper functionality and safety
+
+* We can use ajv to validate JSON against schemas generated with JSON Schema directly in Javascript
+
+* For the project YAML, we can parse it using js-yaml and then validate via ajv like the other files
+
 # Immutable Data & Undo / Redo Functionality
 
 * Immutable edits. This means changes result in a new copy of the project data object. A limited number of these are stored in memory allowing undo / redo functionality.
@@ -62,4 +70,4 @@ User concurrency is naturally supported because everything runs in the client's 
 
 * Users explicitly load their own project files (i.e., no shared backend or autosyncing).
 
-* You don’t use accounts or persistent shared storage.
+* No accounts or persistent shared storage.
