@@ -30,7 +30,10 @@
 
 ## Wire Harness Core
 * Editor UI: vanilla JS to build a single-page app
-* Canvas: Fabric.js
+* Canvas: [Fabric.js](https://fabricjs.com/)
+* Project Files: [JSON](https://www.json.org/json-en.html), [YAML](https://yaml.org/)
+* Project file validation: [ajv](https://ajv.js.org/), [js-yaml](https://nodeca.github.io/js-yaml/), [JSON Schema](https://json-schema.org/)
+* Immutable project data: [Immer](https://immerjs.github.io/immer/)
 
 ## Native App (Windows/Mac/Linux)
 * Electron Forge for cross platform native apps
