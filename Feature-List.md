@@ -188,20 +188,92 @@ This list is intended to drive development by breaking down high-level functiona
 
 # 3D Routing
 
-Import 3D assemblies (STEP/IGES)
+* Import 3D assemblies
 
-Load vehicle or system geometry
+   * Load vehicle or system geometry
 
-Route harness in 3D
+   * STEP import
 
-Drag wires through mounting points
+   * IGES import
 
-Define cable path constraints
+* Route harness in 3D
 
-Auto-flatten to 2D harness board
+   * Drag wires through mounting points
 
-For drawing harness build boards from 3D route
+   * Define cable path constraints
+
+   * harness bend radius limitations
+
+   * Define component locations (connectors, devices)
+
+   * intuitive 3D interaction with wires
+
+* Auto-flatten to 2D harness board
+
+   * For drawing harness build boards from 3D route
 
 # Design Rule Checks
 
+* Pop up to easily set up DRC at the creation of a new project
+
+* Schematic DRC
+
+   * Unconnected pins
+
+   * Open nets
+
+   * Invalid net labels
+
+   * Short circuits / net overlaps
+
+   * Incompatible wire size with connector
+
+   * Solder connection identification (ex:, notify if solder cup connectors violate rule for no soldering set by user)
+
+   * unnecessary wire size change (ex: 20 awg goes to 18 awg without splicing)
+
+   * inconsistent labeling
+
+   * inconsistent wire colors
+
+   * connector missing components (TPA, terminals, boots, key, plugs, etc)
+
+   * incompatible connector mating (keying issue, pin - pin, etc)
+
+* 3D Layout DRC
+
+   * Wire length limits (voltage drop limit)
+
+   * Unsupported bend radius
+
+   * unsupported harness (length / weight limits between mounting points)
+
+   * Missing strain reliefs
+
+* Library validation
+
+   * Incomplete component metadata
+
+   * Deprecated parts warning
+
 # Project Data Exports
+
+* Bill of Materials (BOM)
+
+  * CSV export with part data and quantities
+
+* Wire / cut-list
+
+   * Pin-to-pin wire mappings with length, color, gauge
+
+* Schematic PDF export
+
+   * Printable format for documentation
+
+* DXF export for 2D layouts
+
+   * Send to vendors or import into CAD tools
+
+* 3D harness export (future)
+
+   * STEP file generation from 3D routing
