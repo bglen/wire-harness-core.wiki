@@ -50,6 +50,32 @@ This list is intended to drive development by breaking down high-level functiona
 
 # Project Data
 
+* Project creation and loading
+
+   * Start from scratch
+
+   * import .wh_proj
+
+   * Import from external netlists or ECAD exports
+
+* Project metadata
+
+   * Name, description, tags
+
+   * Versioning, author, date
+
+* Multi-sheet (hierarchal) schematic support
+
+   * Tabs or hierarchical tree view
+
+   * Cross-sheet net referencing
+
+* File structure
+
+   * project.wh_proj – entry point
+
+   * schematic.wh_sch, layout.wh_2d, layout.wh_3d, components.wh_lib, etc.
+
 # Schematics
 
 # Components
