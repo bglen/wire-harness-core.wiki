@@ -4,6 +4,50 @@ This list is intended to drive development by breaking down high-level functiona
 
 # General Application
 
+* Cross-platform availability
+
+   * Web app (via browser)
+
+   * Offline native app (Electron-based for Windows/Mac/Linux)
+
+* Local file-based storage
+
+   * Human-readable YAML or JSON formats (.wh_proj, .wh_sch, etc.)
+
+   * Autosave and manual save with "dirty" state tracking
+
+   * No cloud storage, fully local and portable
+
+* Git-friendly file structure
+
+   * Files are structured to minimize merge conflicts
+
+   * Semantic versioning support for projects
+
+   * Optional .whignore file for managing large assets
+
+* Undo/redo history system
+
+   * Immutable state editing (copy-on-write)
+
+   * Unlimited undo/redo stack with timestamps
+
+* Extensible API for LLM integration
+
+   * Fully documented JSON-based harness schema
+
+   * Exposed API hooks for LLMs to generate/edit harnesses
+
+   * Sandbox mode for simulated LLM-generated edits
+
+* Responsive UI and theming
+
+   * Light/dark modes
+
+   * Zoom/pan for canvases
+
+   * Layouts that adapt to screen size and OS
+
 # Project Data
 
 # Schematics
