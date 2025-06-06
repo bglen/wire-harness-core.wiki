@@ -13,6 +13,7 @@
 [[Feature List]]
 
 ## To Do
+* Create JSON Schemas
 * Populate [[Feature List]] with detailed functionality to develop dev tasks from
 * [[project.wh_proj File Definition]]
 * [[schematic.wh_sch File Definition]]
