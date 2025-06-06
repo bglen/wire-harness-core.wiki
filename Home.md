@@ -11,9 +11,9 @@
 * File upload / download
 
 ## To Do
-* project.wh_proj YAML file definition & documentation
-* schematic.wh_sch JSON file definition & documentation
-* library.wh_sch JSON  file definition & documentation
+* [[project.wh_proj File Definition]]
+* [[schematic.wh_proj File Definition]]
+* [[library.wh_proj File Definition]]
 * create, place, delete connector objects
 
 ## Done
