@@ -55,7 +55,7 @@ References to core project files. Filenames should be relative to the .wh_proj f
 
 `library` Relative path for library.wh_lib file
 
-`bom` Relative path for bom.csv file. If no BOM has been created, this can be blank.
+`bom` Relative path for bom.csv file. If no BOM has been created, this can be `null`.
 
 ## metadata
 
