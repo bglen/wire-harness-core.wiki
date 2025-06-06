@@ -51,10 +51,14 @@ metadata:
 
 References to core project files. Filenames should be relative to the .wh_proj file
 
-`schematic` schematic.wh_sch file.
+`schematic` Relative path for schematic.wh_sch file.
 
-`library` library.wh_lib file
+`library` Relative path for library.wh_lib file
 
-`bom`
+`bom` Relative path for bom.csv file. If no BOM has been created, this can be blank.
 
 ## metadata
+
+`tags`
+
+`revision_history`
