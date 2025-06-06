@@ -11,9 +11,9 @@
 * File upload / download
 
 ## To Do
-* project.yaml file definition & documentation
-* schematic.json file definition & documentation
-* library.json  file definition & documentation
+* project.wh_proj YAML file definition & documentation
+* schematic.wh_sch JSON file definition & documentation
+* library.wh_sch JSON  file definition & documentation
 * create, place, delete connector objects
 
 ## Done
