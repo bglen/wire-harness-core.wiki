@@ -162,7 +162,45 @@ This list is intended to drive development by breaking down high-level functiona
 
 # 2D Routing
 
+* 2D layout editor
+
+   * Draw bundles, wires, branches
+
+   * Add mounting points and clamps
+
+* Connector positioning and orientation
+
+   * Define physical location and rotation
+
+   * Mirror/layout tools
+
+* Routing path tools
+
+   * Auto-bundle wires by shared route
+
+   * Manual and assisted routing
+
+* Length estimation
+
+   * Auto-calculate length of each wire
+
+   * Include slack or tolerance factor
+
 # 3D Routing
+
+Import 3D assemblies (STEP/IGES)
+
+Load vehicle or system geometry
+
+Route harness in 3D
+
+Drag wires through mounting points
+
+Define cable path constraints
+
+Auto-flatten to 2D harness board
+
+For drawing harness build boards from 3D route
 
 # Design Rule Checks
 
