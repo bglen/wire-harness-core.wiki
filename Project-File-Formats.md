@@ -11,6 +11,7 @@
 * YAML for project file and configuration (small amount of data, very human readable)
 * JSON for schematic & netlist data (this data will be large, possibly nested)
 * JSON for component library data
+* We will use [JSON Schema](https://json-schema.org/) for developing the definitions
 
 ## File Extensions:
 * Main Project File: .wh_proj
