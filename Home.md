@@ -13,7 +13,7 @@
 [[Feature List]]
 
 ## To Do
-* Create JSON Schemas
+* load and parse project file into memory
 * Populate [[Feature List]] with detailed functionality to develop dev tasks from
 * [[library.wh_lib File Definition]]
 * create, place, delete connector objects
@@ -24,8 +24,8 @@
 * define how [[Data Handling]] works
 * wire-harness-electron builds from submodule wire-harness-core
 * buildable Electron app via [wire-harness-electron](https://github.com/bglen/wire-harness-electron)
-* project.wh_proj File Definition
-* schematic.wh_sch File Definition
+* project.wh_proj File Schemas
+* schematic.wh_sch File Schemas
 
 # Tech Stack
 
