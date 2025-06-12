@@ -2,7 +2,7 @@
 
 ### Load-once, in-memory editing model
 
-* When a user opens a project, the web app loads the JSON files (e.g., project.json, schematic.json) into in-memory JavaScript objects.
+* When a user opens a project, the web app loads the JSON files (e.g., project.wh_proj, schematic.wh_sch) into in-memory JavaScript objects.
 
 * The user interacts with the UI (drag objects, create wires, label nets), and all changes are reflected in the in-memory data, not immediately written back to disk or storage.
 
@@ -15,8 +15,6 @@
 * Validate project files when loading a project to ensure proper functionality and safety
 
 * We can use ajv to validate JSON against schemas generated with JSON Schema directly in Javascript
-
-* For the project YAML, we can parse it using js-yaml and then validate via ajv like the other files
 
 # Immutable Data & Undo / Redo Functionality
 
