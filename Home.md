@@ -44,6 +44,7 @@
 
 * [Electron](https://www.electronjs.org/) for cross platform native apps
 * [electron-vite](https://electron-vite.org/) as a built tool for Electron and easy JS package bundling
+* `vite-plugin-static-copy` plugin to make Shoelace assets publicly accesable
 * wire-harness-core as a submodule
 
 ## Web App
