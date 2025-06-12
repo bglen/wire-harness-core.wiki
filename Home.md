@@ -34,7 +34,7 @@
 
 ## Wire Harness Core
 
-* Editor UI: vanilla JS to build a single-page app
+* Editor UI: [Shoelace Web Components](https://shoelace.style/)
 * Canvas: [Fabric.js](https://fabricjs.com/)
 * Project Files: [JSON](https://www.json.org/json-en.html), [YAML](https://yaml.org/)
 * Project file validation: [ajv](https://ajv.js.org/), [JSON Schema](https://json-schema.org/)
