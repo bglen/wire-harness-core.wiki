@@ -36,12 +36,13 @@
 * Editor UI: vanilla JS to build a single-page app
 * Canvas: [Fabric.js](https://fabricjs.com/)
 * Project Files: [JSON](https://www.json.org/json-en.html), [YAML](https://yaml.org/)
-* Project file validation: [ajv](https://ajv.js.org/), [js-yaml](https://nodeca.github.io/js-yaml/), [JSON Schema](https://json-schema.org/)
+* Project file validation: [ajv](https://ajv.js.org/), [JSON Schema](https://json-schema.org/)
 * Immutable project data: [Immer](https://immerjs.github.io/immer/)
 
 ## Native App (Windows/Mac/Linux)
 
 * [Electron](https://www.electronjs.org/) for cross platform native apps
+* [electron-vite](https://electron-vite.org/) as a built tool for Electron and easy JS package bundling
 * wire-harness-core as a submodule
 
 ## Web App
