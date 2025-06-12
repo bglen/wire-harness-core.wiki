@@ -5,13 +5,12 @@
 * Suitable for automation and LLM generation
 
 # File Format implementation
-* [[project.wh_proj File Definition]]
-* [[schematic.wh_sch File Definition]]
-* [[library.wh_sch File Definition]]
-* YAML for project file and configuration (small amount of data, very human readable)
+* JSON for project file and configuration
 * JSON for schematic & netlist data (this data will be large, possibly nested)
 * JSON for component library data
-* We will use [JSON Schema](https://json-schema.org/) for developing the definitions
+* Use [https://jsonschema.dev/](https://jsonschema.dev/) for devloping and validating schema definitions
+* Schemas are stored at `schema/` with file extension `*.schema.json`
+* Schema documentation is generated with [jsonschema2md](https://github.com/adobe/jsonschema2md) and stored at `schema/docs/`
 
 ## File Extensions:
 * Main Project File: .wh_proj
