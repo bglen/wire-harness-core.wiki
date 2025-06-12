@@ -1,4 +1,5 @@
 # Product Description
+
 * A cross-platform wire harness design tool for building hardware much quicker. Availible as a web app and Windows/Mac/Linux native offline app.
 
 * Extremely intuitive for EEs familiar with ECAD workflows. The product follows a typical ECAD workflow, starting with netlist creation -> schematic layout -> schematic DRC -> 3D layout -> 3D DRC
@@ -9,16 +10,17 @@
 
 * App integration with electronics distributors such as Octopart, Digikey, etc allow part data and harness component creation to be seamless (similar to RapidHarness). Local harness libraries are created. This will probably turn into the creation of a standard database of components that users can start off with.
 
-# Feature List
-[[Feature List]]
+# [[Feature List]]
 
 ## To Do
+
 * load and parse project file into memory
 * Populate [[Feature List]] with detailed functionality to develop dev tasks from
 * [[library.wh_lib File Definition]]
 * create, place, delete connector objects
 
 ## Done
+
 * basic grid scaling functionality in fabric.js
 * [[Project File Formats]]
 * define how [[Data Handling]] works
@@ -30,6 +32,7 @@
 # Tech Stack
 
 ## Wire Harness Core
+
 * Editor UI: vanilla JS to build a single-page app
 * Canvas: [Fabric.js](https://fabricjs.com/)
 * Project Files: [JSON](https://www.json.org/json-en.html), [YAML](https://yaml.org/)
@@ -37,16 +40,47 @@
 * Immutable project data: [Immer](https://immerjs.github.io/immer/)
 
 ## Native App (Windows/Mac/Linux)
+
 * [Electron](https://www.electronjs.org/) for cross platform native apps
 * wire-harness-core as a submodule
 
 ## Web App
 
 ### Front End
+
 * Static HTML template with Bootstrap elements for everything outside the editor
 * wire-harness-core as a submodule
 
 ### Backend
+
 * Python + Flask (login, file uploads, routing)
 
-### Other
+# Directory Structure
+
+```
+wire-harness-core/
+├── src/
+│   ├── core/                        # Core logic: schema validation, state, undo/redo, etc.
+│   │   ├── state/
+│   │   │   ├── projectState.js      # Manages project data, undo/redo, dirty tracking
+│   │   │   └── history.js           # Handles undo/redo stack logic
+│   │   ├── io/
+│   │   │   ├── loader.js            # Loads and parses .wh_proj files
+│   │   │   ├── saver.js             # Save functionality (to disk or download blob)
+│   │   │   ├── schemaValidator.js   # Uses AJV to validate against schemas
+│   │   │   └── fileUtils.js         # Helpers for file type detection, path handling, etc.
+│   │   └── schema/
+│   │       └── project.schema.json  # JSON Schema for project.wh_proj
+│   │
+│   └── ui/                          # UI rendering logic (not tied to a specific framework)
+│       ├── components/
+│       │   ├── LoadButton.js        # File input and load handler
+│       │   └── SaveButton.js
+│       ├── canvas/                  # Canvas/grid rendering logic (e.g., Fabric.js or WebGL)
+│       │   └── canvasManager.js
+│       └── utils/
+│           └── debounce.js
+│  
+├── README.md
+└── .gitignore
+```
