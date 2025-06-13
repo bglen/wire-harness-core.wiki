@@ -47,7 +47,7 @@ This allows:
 
 ### Component-level rules
 
-Defined in each component JSON. These are inherent to the part. These are separate from Design Rules 
+Defined in each component JSON. These are inherent to the part. These are separate from rules defined by the user for the project using [[Design Rules Check]
 
 Examples:
 
