@@ -32,14 +32,16 @@
 
 ## To Do
 
-* side-bar UI to allow basic functionality and tools
 * load and parse project file into memory
 * Populate [[Feature List]] with detailed functionality to develop dev tasks from
 * [[library.wh_lib File Definition]]
+* outline how [[Library Components]] and their relationships are defined
+* outline how [[Design Rule Check]] works
 * create, place, delete connector objects
 
 ## Done
 
+* side-bar UI to allow basic functionality and tools
 * basic grid scaling functionality in fabric.js
 * [[Project File Formats]]
 * define how [[Data Handling]] works
