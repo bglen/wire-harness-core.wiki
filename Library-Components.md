@@ -13,7 +13,7 @@ Each entry in `library.wh_lib` represents a standalone physical part, described 
 * [[Wires]]
 * [[Splices]]
 * [[Labels]]
-* [[Sleeving / Looms]]
+* [[Sleeving & Looms]]
 * [[Sealing Plugs]]
 * [[Backshells]]
 * [[Devices]]
