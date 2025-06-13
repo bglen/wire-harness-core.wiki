@@ -21,7 +21,7 @@ Each entry in `library.wh_lib` represents a standalone physical part, described 
 * [[In-line Components]]
 * [[Heat Shrink]]
 * [[Grommets]]
-* [[Mounting Hardware]
+* [[Mounting Hardware]]
 
 ---
 
@@ -61,3 +61,13 @@ Examples:
 * A terminal supports AWG 18–22.
 
 * A connector requires sealing plugs for unused positions.
+
+---
+
+## Design Philosophy
+
+* Reusable components: parts like terminals and backshells live once in the library and are referenced many times.
+
+* Context-aware logic: DRC enforces dynamic constraints.
+
+* Separation of data and behavior: immutable part specs live in `library.wh_lib`; policy lives in `drc.wh_drc`.
