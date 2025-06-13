@@ -30,6 +30,10 @@
 
 ### 3 - 4 feature highlight bullet points
 
+* Maintain a single source of truth with native git integration.
+
+* Detect, Identify, and resolve design issues with ECAD-like Design Rules
+
 * ECAD-style workflow tailored for wire harnesses—familiar, fast, and deeply intuitive.
 
 * Cloud-free by design: version-controlled, human-readable files with zero vendor lock-in.
@@ -39,7 +43,3 @@
 * Seamless part lookup and library creation with Octopart/Digikey integration.
 
 * Integrated design rule checks and 3D layout validation to catch errors early.
-
-*
-
-* 
