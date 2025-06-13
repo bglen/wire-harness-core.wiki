@@ -11,6 +11,7 @@ Each entry in `library.wh_lib` represents a standalone physical part, described 
 * [[Connectors]]
 * [[Terminals]]
 * [[Wires]]
+* [[Splices]]
 * [[Labels]]
 * [[Sleeving / Looms]]
 * [[Sealing Plugs]]
