@@ -2,14 +2,20 @@
 
 Electrical contact elements crimped or inserted into connectors.
 
-Fields:
+## Fields:
 
-type: "terminal"
+* `type`: `"terminal"`
 
-part_number, wire_range_awg, insulation_od_range
+* `part_number`, `wire_range_awg`, `insulation_od_range`
 
-current_rating, voltage_rating
+* `current_rating`, `voltage_rating`
 
-crimp_tool, crimp_profile
+* `crimp_tool`, `crimp_profile`
 
-compatible_connectors: list of compatible shell part numbers
+* `compatible_connectors`: list of compatible shell part numbers
+
+* rules:
+```json
+
+
+```
