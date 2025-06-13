@@ -1,3 +1,15 @@
+# Potential Product Names
+## harness.io, wireharness.io, router.io, Wireframe
+
+### One-sentence value proposition
+* Addressing wire harness productivity issues.
+* Supercharging wire harness design productivity.
+* Design wire harnesses at lightning speed with a modern, cloud-free ECAD tool built for hardware pros.
+* The fastest, most intuitive way to design wire harnesses—no cloud, no clutter.
+* Harness design reimagined: intuitive, offline, and built for speed.
+
+[[Product Marketing]]
+
 # Product Description
 
 * A cross-platform wire harness design tool for building hardware much quicker. Availible as a web app and Windows/Mac/Linux native offline app.
@@ -9,6 +21,12 @@
 * Underlying code-based harness design API will allow future auto-generation of  harness components, and allow existing LLMs with API knowledge to easily automate busywork associated with harness design
 
 * App integration with electronics distributors such as Octopart, Digikey, etc allow part data and harness component creation to be seamless (similar to RapidHarness). Local harness libraries are created. This will probably turn into the creation of a standard database of components that users can start off with.
+
+* Maintain a single source of truth with native git integration.
+
+* Detect, Identify, and resolve design issues with ECAD-like Design Rules
+
+* 
 
 # [[Feature List]]
 
