@@ -6,6 +6,7 @@ Connector shells that define positions, geometry, and mating.
 - `part_number`, `manufacturer`, `description`
 - `positions`: number of pin cavities
 - `geometry`: `{ pin_map: { "1": {x, y}, ... } }`
+- `connection_type`: `"crimp" | "solder"`
 - `required_terminal_type`: terminal part number
 - `sealing_plug_type`: optional sealing plug part
 - `compatible_backshells`: list of part numbers
