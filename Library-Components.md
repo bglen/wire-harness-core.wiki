@@ -19,6 +19,11 @@ Each entry in `library.wh_lib` represents a standalone physical part, described 
 * [[Devices]]
 * [[Connector Accessories]]
 * [[In-line Components]]
+* [[Heat Shrink]]
+* [[Grommets]]
+* [[Mounting Hardware]
+
+---
 
 ## Component Relationships
 
@@ -42,6 +47,8 @@ This allows:
 * Visual/DRC validation of unpopulated or missing components
 
 * BOM auto-generation
+
+---
 
 ## Rules and Validation
 
