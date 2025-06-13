@@ -19,3 +19,38 @@ Each entry in `library.wh_lib` represents a standalone physical part, described 
 * [[Devices]]
 * [[Connector Accessories]]
 * [[In-line Components]]
+
+## Component Relationships
+
+Components are modular. Connectors reference terminals, plugs, and accessories by part number.
+
+```json
+{
+  "type": "connector_shell",
+  "part_number": "DT04-4P",
+  "required_terminal_type": "0462-201-16141",
+  "sealing_plug_type": "114017",
+  "mating_part_numbers": ["DT06-4S"],
+  "compatible_backshells": ["DT-Backshell-90", "DT-Backshell-Straight"]
+}
+
+```
+This allows:
+
+* Shared use of parts like terminals across connectors
+
+* Visual/DRC validation of unpopulated or missing components
+
+* BOM auto-generation
+
+## Rules and Validation
+
+### Component-level rules
+
+Defined in each component JSON. These are inherent to the part. These are separate from Design Rules 
+
+Examples:
+
+* A terminal supports AWG 18–22.
+
+* A connector requires sealing plugs for unused positions.
