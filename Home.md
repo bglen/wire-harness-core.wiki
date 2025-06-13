@@ -36,7 +36,7 @@
 * Populate [[Feature List]] with detailed functionality to develop dev tasks from
 * [[library.wh_lib File Definition]]
 * outline how [[Library Components]] and their relationships are defined
-* outline how [[Design Rule Check]] works
+* outline how [[Design Rules Check]] works
 * create, place, delete connector objects
 
 ## Done
