@@ -34,6 +34,8 @@
 
 * Detect, Identify, and resolve design issues with ECAD-like Design Rules
 
+* Automated component and netlist generation to supercharge productivity.
+
 * ECAD-style workflow tailored for wire harnesses—familiar, fast, and deeply intuitive.
 
 * Cloud-free by design: version-controlled, human-readable files with zero vendor lock-in.
