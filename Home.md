@@ -10,6 +10,8 @@
 
 [[Product Marketing]]
 
+---
+
 # Product Description
 
 * A cross-platform wire harness design tool for building hardware much quicker. Availible as a web app and Windows/Mac/Linux native offline app.
@@ -26,9 +28,15 @@
 
 * Detect, Identify, and resolve design issues with ECAD-like Design Rules
 
-* 
+---
 
-# [[Feature List]]
+# Product Aspects 
+
+* [[Feature List]]
+
+* [[Library Components]]
+
+* [[Output Generation]]
 
 ## To Do
 
@@ -49,6 +57,8 @@
 * buildable Electron app via [wire-harness-electron](https://github.com/bglen/wire-harness-electron)
 * project.wh_proj File Schemas
 * schematic.wh_sch File Schemas
+
+---
 
 # Tech Stack
 
@@ -77,6 +87,8 @@
 ### Backend
 
 * Python + Flask (login, file uploads, routing)
+
+---
 
 # Directory Structure
 
