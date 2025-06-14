@@ -3,7 +3,7 @@ Connector shells that define positions, geometry, and mating.
 
 **Fields:**
 - `type`: `"connector_shell"`
-- `part_number`, `manufacturer`, `description`
+- `part_number`, `manufacturer`, `series`, `description`
 - `positions`: number of pin cavities
 - `geometry`: `{ pin_map: { "1": {x, y}, ... } }`
 - `connection_type`: `"crimp" | "solder"`
