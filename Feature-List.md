@@ -130,6 +130,8 @@ This list is intended to drive development by breaking down high-level functiona
 
    * Save user-created connectors and wires for future use
 
+   * Allow users to save common bundling / looming schemes so they can be easily re-applied
+
 # Libraries
 
 * Local component library system
