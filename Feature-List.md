@@ -76,6 +76,14 @@ This list is intended to drive development by breaking down high-level functiona
 
    * schematic.wh_sch, layout.wh_2d, layout.wh_3d, components.wh_lib, etc.
 
+* Multiple Harness Configurations
+
+   * Create multiple versions of the harness schematics to support different features / changes.
+
+   * The default editing context will apply to all configurations. Switch context to specifically edit a certain config. These edits will automatically be highlighted in output files (PDF harness schematics)
+
+   * This feature is particularly used in automotive environments.
+
 # Schematics
 
 * Object placement and editing
