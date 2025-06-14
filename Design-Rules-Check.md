@@ -12,13 +12,15 @@
 
 - enforce no soldering (identify inline components, solder cup connectors, or power resistors that require soldered terminals)
 
-Enforce standards (example: MIL or UL94-v0)
+- Enforce standards (example: MIL or UL94-v0)
 
 - enforce connector labeling (heat shrink labels / tags)
 
 - pin to pin errors 
 
 - enforce terminal position placements (ex: power first, then data, separate power / gnd)
+
+- enforce connector type requirements (ex: wire-to-wire must be waterproof)
 
 ## LLM capabilities 
 
