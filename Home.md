@@ -36,6 +36,10 @@
 
 * [[Library Components]]
 
+* [[Schematics]]
+
+* [[Design Rule Check]]
+
 * [[Output Generation]]
 
 ## To Do
