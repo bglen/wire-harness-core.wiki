@@ -24,7 +24,7 @@ This list is intended to drive development by breaking down high-level functiona
 
    * Semantic versioning support for projects
 
-   * Optional .whignore file for managing large assets
+   * Optional wh.gitignore file for good repo management
 
 * Undo/redo history system
 
@@ -118,11 +118,17 @@ This list is intended to drive development by breaking down high-level functiona
 
 # Components
 
-* Connector creation wizard
+* Component creation wizard for manual creation
 
    * Define pin count, layout, gender, mount type
 
    * Assign part number and metadata
+
+* Auto-generation of components from datasheet.
+
+   * Use pre-trained LLM datasheet reading model to populate the creation wizard
+
+   * dragging a datasheet directly into the canvas will active the wizard
 
 * Wire types and attributes
 
