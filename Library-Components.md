@@ -72,3 +72,13 @@ Examples:
 * Context-aware logic: DRC enforces dynamic constraints.
 
 * Separation of data and behavior: immutable part specs live in `library.wh_lib`; policy lives in `drc.wh_drc`.
+
+---
+
+## Component Creation
+
+- [[Manual Creation]]
+
+- [[Component Search Engine Integration]]
+
+- [[AI-assistend Creation]]
