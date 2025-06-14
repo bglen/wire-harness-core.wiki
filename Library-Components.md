@@ -22,6 +22,7 @@ Each entry in `library.wh_lib` represents a standalone physical part, described 
 * [[Heat Shrink]]
 * [[Grommets]]
 * [[Mounting Hardware]]
+* [[Hierarchal Sheet]]
 
 ---
 
