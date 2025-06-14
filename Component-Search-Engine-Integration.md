@@ -36,6 +36,7 @@ Integrate real-time electronic parts search and import features into your wire h
 - **URL**: [https://developer.digikey.com/](https://developer.digikey.com/)
 - **Auth**: OAuth2 (requires approval)
 - **Features**: Search, pricing, datasheets
+- free tier allows 1000 searches / day
 
 ### Mouser API
 
