@@ -22,6 +22,8 @@
 
 - enforce connector type requirements (ex: wire-to-wire must be waterproof)
 
+- calculate and flag high voltage drop
+
 ## LLM capabilities 
 
 Note: all LLM changes to the design must be actively approved by user to ensure trust and accuracy.
