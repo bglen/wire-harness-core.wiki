@@ -10,6 +10,8 @@ Individual or multi-conductor wires.
 
 * `voltage_rating`, `temp_rating`
 
+* `resistivity`
+
 * `insulation_thickness`, `shield_type`, `core_count` (for multiconductor)
 
 * `standards_met`
