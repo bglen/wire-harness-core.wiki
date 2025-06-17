@@ -10,4 +10,6 @@ TODO: handle devices with bulkhead connectors, connectors attached to pigtails, 
 
 * `connectors`: array of part numbers
 
+* `avg_current_draw`, `peak_current_draw`
+
 * `mounting_type`
