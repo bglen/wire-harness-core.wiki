@@ -12,6 +12,8 @@ Electrical contact elements crimped or inserted into connectors.
 
 * `crimp_tool`, `crimp_profile`
 
+* `typical_mating_resistance`
+
 * `compatible_connectors`: list of compatible shell part numbers
 
 * rules:
