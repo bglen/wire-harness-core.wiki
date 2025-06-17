@@ -24,6 +24,8 @@
 
 - calculate and flag high voltage drop
 
+- enforce max point-to-point resistance
+
 ## LLM capabilities 
 
 Note: all LLM changes to the design must be actively approved by user to ensure trust and accuracy.
